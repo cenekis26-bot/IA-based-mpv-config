@@ -1,0 +1,15 @@
+# --- SHADERS GLSL ---
+# Conmutar Shaders
+# FSRCNNX (Super-Resolución) = change-list glsl-shaders toggle "~~/shaders/FSRCNNX_x2_16-0-4-1.glsl"
+# CAS (Contrast Adaptive Sharpening) = change-list glsl-shaders toggle "~~/shaders/CAS-scaled.glsl"
+# Limpiar todos los Shaders = change-list glsl-shaders clr ""
+
+-
+# --- PROCESAMIENTO Y DEBAND ---
+# Activar/Desactivar Deband = cycle deband
+# Alternar Interpolación = cycle interpolation
+
+-
+# --- NAVEGACIÓN Y ARCHIVO ---
+Abrir archivo... = script-binding uosc/open-file
+Historial reciente = script-binding uosc/items
